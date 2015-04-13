@@ -4,7 +4,7 @@
 <br>
 <br>
 <b>Study Resources:-</b><br>
-[1] Introduction to <a href="https://www.coursera.org/learn/engineering-mechanics-statics/">Mechanical</a> Engineering -- <a href="http://ruina.tam.cornell.edu/Book/RuinaPratap1-15-13.pdf">Statics and Dynamics</a> [Free Online PDF reading]
+[1] Introduction to <a href="https://www.coursera.org/learn/engineering-mechanics-statics/">Mechanical</a> Engineering -- <a href="http://ruina.tam.cornell.edu/Book/RuinaPratap1-15-13.pdf">Statics & Dynamics</a> [Online PDF reading]
 <br>
 <br>
 [add more contents]
