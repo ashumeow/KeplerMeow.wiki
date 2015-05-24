@@ -17,4 +17,7 @@
 [1] <a href="http://www.teslauniverse.com/pdf/articles/19010104-01.pdf">A message from Mars</a> -- January 3rd and 4th, 1903. <br>
 [2] <a href="http://www.ciampini.info/file/ferrari/DO%20ANDROIDS%20DREAM%20OF%20ELECTRIC%20SHEEP.pdf">Do Androids Dream of Electric Sheep?</a> [1968 book]<br>
 <br>
+<b>Some interesting updates:</b><br>
+[1] <a href="http://en.wikipedia.org/wiki/A_Message_from_Earth">A Message from Earth</a> to <a href="http://en.wikipedia.org/wiki/Gliese_581_c">Gliese 581-C</a> --- October 9th, 2008.<br>
+<br>
 [add more contents]
