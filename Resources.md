@@ -20,4 +20,7 @@
 <b>Some interesting updates:</b><br>
 [1] <a href="http://en.wikipedia.org/wiki/A_Message_from_Earth">A Message from Earth</a> to <a href="http://en.wikipedia.org/wiki/Gliese_581_c">Gliese 581-C</a> --- October 9th, 2008.<br>
 <br>
+<b>Interesting projects:</b><br>
+[1] <a href="https://github.com/google/deepdream">Google's DeepDream</a><br>
+<br>
 [add more contents]
