@@ -15,7 +15,8 @@
 <b>Study Resources:-</b><br>
 [1] Introduction to <a href="https://www.coursera.org/learn/engineering-mechanics-statics/">Mechanical</a> Engineering -- <a href="http://ruina.tam.cornell.edu/Book/RuinaPratap1-15-13.pdf">Statics & Dynamics</a> [Online PDF reading]
 <br>
-<br>
+[2] <a href="http://cdn.preterhuman.net/texts/science_and_technology/physics/Optics/Handbook%20of%20Optics%20%20second%20edition%20vol.%202%20-%20Bass%20M.pdf">Handbook of Optics</a> [PDF], volume 2, 2nd edition, 1995.
+<br> <br>
 <b>Old is Gold:-</b><br>
 [1] <a href="http://www.teslauniverse.com/pdf/articles/19010104-01.pdf">A message from Mars</a> -- January 3rd and 4th, 1903. <br>
 [2] <a href="http://www.ciampini.info/file/ferrari/DO%20ANDROIDS%20DREAM%20OF%20ELECTRIC%20SHEEP.pdf">Do Androids Dream of Electric Sheep?</a> [1968 book]<br>
